@@ -4,3 +4,7 @@ version = "0.1.0"
 description = "Find duplicate files by size and SHA-256 digest and report reclaimable bytes."
 authors = [{ name = "Bastien Fontaine" }]
 requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+dedupe = "dedupe.cli:main"
